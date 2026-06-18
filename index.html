@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Engineering Colleges Maharashtra 2026</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f3f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .container {
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.15);
+            max-width: 480px;
+            width: 90%;
+        }
+        h2 {
+            color: #d32f2f;
+            margin-bottom: 5px;
+            font-size: 22px;
+        }
+        .subtitle {
+            color: #2c3e50;
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .college-list {
+            text-align: left;
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #007bff;
+            margin-bottom: 20px;
+        }
+        .college-list ol {
+            margin: 0;
+            padding-left: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 6px;
+            width: 100%;
+            transition: background 0.2s;
+            box-shadow: 0 3px 10px rgba(40,167,69,0.3);
+        }
+        .btn:hover {
+            background-color: #218838;
+        }
+        /* Hidden initially */
+        #prank-content {
+            display: none;
+        }
+        #prank-content img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 12px;
+            margin-top: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+        .funny-text {
+            font-size: 26px;
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+        .punchline {
+            color: #c0392b;
+            font-size: 22px;
+            font-weight: 900;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="initial-screen">
+            <h2>MHT-CET College Predictor 2026</h2>
+            <div class="subtitle">🎯 Top 10 Engineering Colleges of Maharashtra (Pune) in 80-90 Percentile</div>
+            
+            <div class="college-list">
+                <ol>
+                    <li>DY Patil College of Engineering, Akurdi</li>
+                    <li>Progressive Education Society's Modern College</li>
+                    <li>JSPM’s Rajarshi Shahu College of Engineering</li>
+                    <li>MIT Academy of Engineering, Alandi</li>
+                    <li>Singhad College of Engineering, Vadgaon</li>
+                    <li>Nutani College of Engineering (NCER)</li>
+                    <li>AISSMS Institute of Information Technology</li>
+                    <li>Marathwada Mitra Mandal’s College (MMCOE)</li>
+                    <li>Pimpri Chinchwad College of Engineering & Research</li>
+                    <li>[Loading Best Option for You...]</li>
+                </ol>
+            </div>
+            
+            <button class="btn" onclick="revealPrank()">Click Here for Your Best Match 🚀</button>
+        </div>
+
+        <div id="prank-content">
+            <div class="funny-text">🎉 BEST MATCH  FOUND! 🎉</div>
+            
+            <img src="dost.jpg" alt="Best College Option">
+            
+            <div class="punchline">Yeh hai nish@nt tera  best college, aja  baith jaa isme 😂🤣🔥</div>
+        </div>
+    </div>
+
+    <audio id="prank-audio" src="gaana.mp3" loop></audio>
+
+    <script>
+        function revealPrank() {
+            // 1. Pehle screen ko hide karo
+            document.getElementById('initial-screen').style.display = 'none';
+            
+            // 2. Prank screen ko show karo
+            document.getElementById('prank-content').style.display = 'block';
+            
+            // 3. Gaana bajao (Local file gaana.mp3)
+            var audio = document.getElementById('prank-audio');
+            
+            // Volume thoda tez rakhne ke liye
+            audio.volume = 1.0; 
+            
+            audio.play().catch(function(error) {
+                console.log("Audio play failed. Check if file name is exactly 'gaana.mp3' in the folder.", error);
+            });
+        }
+    </script>
+
+</body>
+</html>
